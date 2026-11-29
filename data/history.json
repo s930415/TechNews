@@ -1374,5 +1374,37 @@
     "url": "https://github.com/os6/nospeaker",
     "source": "github",
     "wildcard": true
+  },
+  {
+    "at": "2026-11-29T22:03:05.610Z",
+    "id": "dd126d7a",
+    "title": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-29T22:03:06.611Z",
+    "id": "e8e51913",
+    "title": "If you want failover to work well, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-29T22:03:07.621Z",
+    "id": "a0517c53",
+    "title": "A decades-old bug in Knuth's long division",
+    "url": "https://kolja.rs/algorithm-d/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-29T22:03:08.617Z",
+    "id": "90cf12ea",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "source": "hn",
+    "wildcard": true
   }
 ]
