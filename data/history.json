@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-16T22:03:49.733Z",
-    "id": "9a739443",
-    "title": "How the Claude Code team does code review",
-    "url": "https://claude.dev/blog/solving-code-review-at-anthropic/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-16T22:03:50.773Z",
-    "id": "e4018d8e",
-    "title": "Postgres 19 delayed after AI reviewers find more bugs than humans can fix",
-    "url": "https://www.theregister.com/databases/2026/10/16/postgres-19-delayed-after-ai-reviewers-find-more-bugs-than-humans-can-fix/5303471",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-16T22:03:51.819Z",
-    "id": "7a6a342e",
-    "title": "Claude reveals ECDSA curve origins",
-    "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-16T22:03:52.856Z",
-    "id": "d9145e69",
-    "title": "RFC8950: Announce IPv4 with an IPv6 next-hop",
-    "url": "https://anuragbhatia.com/post/2026/06/rfc8950-announce-ipv4-with-ipv6-next-hop/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-17T22:03:02.860Z",
     "id": "072f3289",
     "title": "Developing for Debugging (2025)",
@@ -1436,6 +1404,38 @@
     "id": "60f2d6dc",
     "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
     "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-01T22:02:40.666Z",
+    "id": "8240c66d",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-01T22:02:41.677Z",
+    "id": "4f6cf397",
+    "title": "From one Claude Code session to a team of agents",
+    "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-01T22:02:42.680Z",
+    "id": "0678f357",
+    "title": "Killed any mutants lately?",
+    "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-01T22:02:43.682Z",
+    "id": "4debd8bd",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
     "source": "hn",
     "wildcard": true
   }
