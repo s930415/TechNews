@@ -1406,5 +1406,37 @@
     "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
     "source": "hn",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-03T22:03:21.662Z",
+    "id": "f65bf65e",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-03T22:03:22.671Z",
+    "id": "fb4e6a12",
+    "title": "Agent harnesses need their eBPF",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-03T22:03:23.680Z",
+    "id": "330b02c2",
+    "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+    "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-03T22:03:24.700Z",
+    "id": "177f2680",
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "source": "hn",
+    "wildcard": true
   }
 ]
