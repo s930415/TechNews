@@ -1,69 +1,5 @@
 [
   {
-    "at": "2026-10-19T22:03:33.702Z",
-    "id": "35202454",
-    "title": "Speeding up code review with `small-change`",
-    "url": "https://lethain.com/small-changes/",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-19T22:03:35.080Z",
-    "id": "2fedff38",
-    "title": "feder-cr/git-ai — Git designed for AI agents.",
-    "url": "https://github.com/feder-cr/git-ai",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-19T22:03:36.081Z",
-    "id": "c08e28e1",
-    "title": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-19T22:03:37.094Z",
-    "id": "419420d4",
-    "title": "Wine ported to OpenBSD",
-    "url": "https://marc.info/?l=openbsd-ports&m=179236125692175",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
-    "at": "2026-10-20T22:03:31.851Z",
-    "id": "6718ea3c",
-    "title": "Jepsen: Orkes Conductor 5.3.2",
-    "url": "https://jepsen.io/analyses/orkes-conductor-5.3.2",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-20T22:03:32.874Z",
-    "id": "8ffede9a",
-    "title": "EMudhra Intermediate CA Compromise",
-    "url": "https://emudhra.we-have-a-problem.com/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-20T22:03:33.884Z",
-    "id": "c5d69ce6",
-    "title": "Go will reject certificate chains containing eight distrusted SPKIs",
-    "url": "https://github.com/golang/go/issues/82345",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-20T22:03:34.904Z",
-    "id": "32c44052",
-    "title": "How I got over 300 Tor exit nodes removed",
-    "url": "https://kaba.cx/posts/20261020_Tor/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-21T22:03:34.471Z",
     "id": "402b082e",
     "title": "AI agent fixed the bug, but what else did it change?",
@@ -1436,6 +1372,38 @@
     "id": "177f2680",
     "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
     "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-04T22:04:06.209Z",
+    "id": "a23b798f",
+    "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+    "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-04T22:04:07.230Z",
+    "id": "649e2bcb",
+    "title": "deterministic-machines/deslop-please — Bring (back) sanity to your code",
+    "url": "https://github.com/deterministic-machines/deslop-please",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-04T22:04:08.243Z",
+    "id": "28b623dd",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-04T22:04:09.350Z",
+    "id": "8a932c0e",
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
     "source": "hn",
     "wildcard": true
   }
