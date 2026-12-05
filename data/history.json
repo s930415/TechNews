@@ -1406,5 +1406,37 @@
     "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
     "source": "hn",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-05T22:02:45.067Z",
+    "id": "f486d438",
+    "title": "Snapshot tests in Gleam: smarter testing, less work",
+    "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-05T22:02:46.085Z",
+    "id": "0ff6fe70",
+    "title": "Why not rewrite ESLint in Rust?",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-05T22:02:47.100Z",
+    "id": "37ebf839",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-05T22:02:48.125Z",
+    "id": "1b11d264",
+    "title": "luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "url": "https://github.com/luka0x12/Lyra",
+    "source": "github",
+    "wildcard": true
   }
 ]
