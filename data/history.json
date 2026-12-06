@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-21T22:03:34.471Z",
-    "id": "402b082e",
-    "title": "AI agent fixed the bug, but what else did it change?",
-    "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-21T22:03:35.466Z",
-    "id": "39803959",
-    "title": "LayerFS: The filesystem for AI coding agents",
-    "url": "https://layerfs.ai/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-21T22:03:36.472Z",
-    "id": "871d740e",
-    "title": "Compromised LiteLLM 1.107.0 on PyPI Installs a Credential Stealer and Backdoor",
-    "url": "https://safedep.io/litellm-pypi-compromise-credential-stealer-backdoor/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-21T22:03:37.475Z",
-    "id": "d1bab045",
-    "title": "How to Run Turing-Complete Malware in PyTorch's Backward Pass",
-    "url": "https://elonlit.com/scrivings/how-to-run-turing-complete-malware-in-pytorchs-backward-pass/",
-    "source": "lobsters",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-22T22:04:13.172Z",
     "id": "b328ea61",
     "title": "Show HN: Omnara – Open-source alternative to Claude Managed Agents",
@@ -1437,6 +1405,38 @@
     "title": "luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
     "url": "https://github.com/luka0x12/Lyra",
     "source": "github",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-06T22:03:47.485Z",
+    "id": "25ccf90f",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-06T22:03:48.508Z",
+    "id": "cc1f9018",
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-06T22:03:49.533Z",
+    "id": "2194b1d7",
+    "title": "For random numbers on the GPU, encrypt a counter",
+    "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-06T22:03:50.560Z",
+    "id": "0d84139e",
+    "title": "How fast can you break an elliptic curve?",
+    "url": "https://ecdlp.live/",
+    "source": "hn",
     "wildcard": true
   }
 ]
