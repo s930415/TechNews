@@ -1,69 +1,5 @@
 [
   {
-    "at": "2026-10-22T22:04:13.172Z",
-    "id": "b328ea61",
-    "title": "Show HN: Omnara – Open-source alternative to Claude Managed Agents",
-    "url": "https://github.com/omnara-ai/omnara",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-22T22:04:14.173Z",
-    "id": "da87a51a",
-    "title": "PHP web runtimes (CVE-2026-109618 and CVE-2026-109619)",
-    "url": "https://aws.amazon.com/security/security-bulletins/2026-143-aws/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-22T22:04:15.180Z",
-    "id": "f820cbac",
-    "title": "Faster than earcut: triangulating 3.7M map polygons in 489 ms",
-    "url": "https://globus.software/blog/2026/10/16/cutting-map-polygons/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-22T22:04:16.177Z",
-    "id": "24575726",
-    "title": "rohit267/net-merge — Use all your network adapters at once on Windows/Linux/Mac: per-connection load balancing over Wi-Fi, Ethernet and phone/USB tethers (TUN + Wintun)",
-    "url": "https://github.com/rohit267/net-merge",
-    "source": "github",
-    "wildcard": true
-  },
-  {
-    "at": "2026-10-23T22:02:35.860Z",
-    "id": "ee098f67",
-    "title": "UUIDv7 doesn't have the properties you think it does",
-    "url": "https://alexsci.com/blog/uuidv7-is-weird/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-23T22:02:36.860Z",
-    "id": "81c9b307",
-    "title": "Can we replace a $150k Looker with a bucket of HTML files?",
-    "url": "https://david.lequin.dev/blog/bi-software-is-dead/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-23T22:02:37.875Z",
-    "id": "1360bd8e",
-    "title": "LLMs are making formal software verification feasible at a much larger scale",
-    "url": "https://www.anthropic.com/research/formal-verification",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-23T22:02:38.883Z",
-    "id": "ee67c9da",
-    "title": "Jank – The native Clojure dialect with seamless C++ interop",
-    "url": "https://jank-lang.org/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-24T22:03:13.428Z",
     "id": "c9ff2b06",
     "title": "The Polyglot's Dilemma: Conformance Testing a Dozen Specs in as Many Languages",
@@ -1436,6 +1372,38 @@
     "id": "0d84139e",
     "title": "How fast can you break an elliptic curve?",
     "url": "https://ecdlp.live/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-07T22:02:58.540Z",
+    "id": "fde640df",
+    "title": "openai/mcpfs — MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-07T22:02:59.550Z",
+    "id": "db701df9",
+    "title": "The Last Human Release of SQLite",
+    "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-07T22:03:00.557Z",
+    "id": "597141b7",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-07T22:03:01.575Z",
+    "id": "5c1eb4c9",
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
     "source": "hn",
     "wildcard": true
   }
