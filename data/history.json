@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-24T22:03:13.428Z",
-    "id": "c9ff2b06",
-    "title": "The Polyglot's Dilemma: Conformance Testing a Dozen Specs in as Many Languages",
-    "url": "https://emptysqua.re/blog/polyglots-dilemma/",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-24T22:03:14.436Z",
-    "id": "d6452a02",
-    "title": "Twelve years of distributed SQLite",
-    "url": "https://philipotoole.com/twelve-years-of-distributed-sqlite/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-24T22:03:15.474Z",
-    "id": "889ff424",
-    "title": "Securing our frontier model training environment",
-    "url": "https://openai.com/index/securing-our-frontier-model-training-environment/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-24T22:03:17.104Z",
-    "id": "d2c216e7",
-    "title": "John Carmack on the Goose Language: multiple data stacks and relative references",
-    "url": "https://twitter.com/ID_AA_Carmack/status/2113704269274636568",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-25T22:02:28.664Z",
     "id": "d7598384",
     "title": "All you need is Wide Events, not \"Metrics, Logs and Traces\"",
@@ -1404,6 +1372,38 @@
     "id": "5c1eb4c9",
     "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
     "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-08T22:03:47.488Z",
+    "id": "0299fe87",
+    "title": "Asked coding agents to record the problems while working, they recorded nothing",
+    "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-08T22:03:48.520Z",
+    "id": "80c9984d",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-08T22:03:49.553Z",
+    "id": "5ee9eea3",
+    "title": "Disruption with GitHub Actions",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-08T22:03:50.583Z",
+    "id": "dfa41f00",
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "url": "https://zhoujingyu.com/nedo/",
     "source": "hn",
     "wildcard": true
   }
