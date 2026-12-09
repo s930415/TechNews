@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-25T22:02:28.664Z",
-    "id": "d7598384",
-    "title": "All you need is Wide Events, not \"Metrics, Logs and Traces\"",
-    "url": "https://isburmistrov.substack.com/p/all-you-need-is-wide-events-not-metrics",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-25T22:02:29.680Z",
-    "id": "61cc1fd2",
-    "title": "Show HN: Farol – A risk map of a pull request for the person who approves it",
-    "url": "https://github.com/winnin/farol",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-25T22:02:30.699Z",
-    "id": "40d84bca",
-    "title": "When a glibc update accidentally breaks Chromium's audio (2021)",
-    "url": "https://refi64.dev/posts/chromium-audio-break.html",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-25T22:02:31.717Z",
-    "id": "1dc75a32",
-    "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-    "url": "https://lynchlab.net/llm-skin-cancer",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-26T22:03:40.830Z",
     "id": "d91f0b10",
     "title": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
@@ -1404,6 +1372,38 @@
     "id": "dfa41f00",
     "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
     "url": "https://zhoujingyu.com/nedo/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-09T22:03:19.805Z",
+    "id": "0dde7744",
+    "title": "Building a bare-metal cloud provider with 48 people: Railway",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-09T22:03:20.826Z",
+    "id": "c6fc9559",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-09T22:03:21.844Z",
+    "id": "889eea40",
+    "title": "What’s a “software factory” anyway?",
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-09T22:03:22.850Z",
+    "id": "5da8d85e",
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/",
     "source": "hn",
     "wildcard": true
   }
