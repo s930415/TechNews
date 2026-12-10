@@ -1406,5 +1406,37 @@
     "url": "https://essenceia.github.io/projects/expresso/",
     "source": "hn",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-10T22:02:52.539Z",
+    "id": "1fa63978",
+    "title": "GitLab Pushes a Prompt Injection to Every Instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-10T22:02:53.603Z",
+    "id": "01a17555",
+    "title": "Claude likes to silently change your contracts",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-10T22:02:54.622Z",
+    "id": "5c9c9c95",
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-10T22:02:55.631Z",
+    "id": "a0247ad4",
+    "title": "The x86-64 levels do not match the hardware",
+    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+    "source": "hn",
+    "wildcard": true
   }
 ]
