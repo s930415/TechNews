@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-26T22:03:40.830Z",
-    "id": "d91f0b10",
-    "title": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
-    "url": "https://www.wiz.io/blog/gheist-attempted-scaled-abuse-of-stolen-github-tokens-stumbles",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-26T22:03:41.865Z",
-    "id": "2693f45a",
-    "title": "Type Server Protocol",
-    "url": "https://github.com/microsoft/pylance-release/blob/main/docs/tsp/type-server-protocol.md",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-26T22:03:42.883Z",
-    "id": "bcce0e72",
-    "title": "Fixing Tool-Call Accuracy in vLLM",
-    "url": "https://www.ubicloud.com/blog/fixing-tool-call-accuracy-in-vllm",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-26T22:03:43.897Z",
-    "id": "71a132ad",
-    "title": "Partyline: A group voice application for Reticulum, built on LXST",
-    "url": "https://github.com/RFnexus/partyline",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-27T22:03:28.318Z",
     "id": "8af34d90",
     "title": "Here be monsters: What do you still need to know when agents do the work?",
@@ -1436,6 +1404,38 @@
     "id": "a0247ad4",
     "title": "The x86-64 levels do not match the hardware",
     "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-11T22:03:19.530Z",
+    "id": "278282b2",
+    "title": "From calling tools to writing scripts: MCP Code Mode over an SDK",
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-11T22:03:20.588Z",
+    "id": "de151d7d",
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-11T22:03:21.649Z",
+    "id": "295a4a02",
+    "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+    "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-11T22:03:22.717Z",
+    "id": "53d4356c",
+    "title": "500 papers report randomly generated numbers as data",
+    "url": "https://blacklight.science/posts/papers-report-rng-data/",
     "source": "hn",
     "wildcard": true
   }
