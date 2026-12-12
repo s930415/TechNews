@@ -1,53 +1,5 @@
 [
   {
-    "at": "2026-10-27T22:03:28.318Z",
-    "id": "8af34d90",
-    "title": "Here be monsters: What do you still need to know when agents do the work?",
-    "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-27T22:03:29.478Z",
-    "id": "843f0669",
-    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
-    "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-27T22:03:30.508Z",
-    "id": "bfdba109",
-    "title": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model (155 responses)",
-    "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-27T22:03:31.523Z",
-    "id": "18198893",
-    "title": "Classification of Finite Simple Groups Formalized in Lean",
-    "url": "https://cfsg.axiommath.ai/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
-    "at": "2026-10-28T22:03:25.517Z",
-    "id": "4e1770d9",
-    "title": "The 14 GB cold-start problem: Rebuilding self-hosted GitHub Actions runners on Azure Kubernetes Service",
-    "url": "https://www.thoughtworks.com/insights/articles/rebuilding-self-hosted-github-actions-runners-on-aks",
-    "source": "rss",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-28T22:03:26.527Z",
-    "id": "1ca8390d",
-    "title": "Reviewers rarely talk about reliability. Owners bring it up twice as often",
-    "url": "https://www.bettascore.ai/research/reliability-reviewers-vs-owners",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
     "at": "2026-10-28T22:03:27.567Z",
     "id": "71d9cb2b",
     "title": "Code-execution flaw in UEFI firmware threatens most servers on planet Earth",
@@ -1436,6 +1388,38 @@
     "id": "53d4356c",
     "title": "500 papers report randomly generated numbers as data",
     "url": "https://blacklight.science/posts/papers-report-rng-data/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-12T22:03:23.158Z",
+    "id": "de41b173",
+    "title": "anomalyco/tear — Deterministic simulation and model-based testing. Verify your code.",
+    "url": "https://github.com/anomalyco/tear",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-12T22:03:24.204Z",
+    "id": "e0d9baa5",
+    "title": "Lean is cool, but have you heard of Dafny?",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-12T22:03:25.260Z",
+    "id": "3b0b58cb",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-12T22:03:26.303Z",
+    "id": "8d786372",
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
     "source": "hn",
     "wildcard": true
   }
