@@ -1,98 +1,1442 @@
 [
   {
-    "at": "2026-07-24T09:04:48.620Z",
-    "id": "3bc63f29",
-    "title": "Why Software Factories Fail (or: harness engineering is not enough)",
-    "url": "https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md",
+    "at": "2026-10-27T22:03:28.318Z",
+    "id": "8af34d90",
+    "title": "Here be monsters: What do you still need to know when agents do the work?",
+    "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
     "source": "hn",
     "wildcard": false
   },
   {
-    "at": "2026-07-24T09:04:49.646Z",
-    "id": "90c787e5",
-    "title": "You can now run same OCI images as containers or Firecracker microVMs",
-    "url": "https://github.com/pullrun/pullrun",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T09:04:50.641Z",
-    "id": "9b21689a",
-    "title": "Code mode yields a 99.2% cost reduction in our systems",
-    "url": "https://www.agent-swarm.dev/blog/code-mode-token-savings",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T09:04:51.634Z",
-    "id": "2f559b07",
-    "title": "The Visual 6502",
-    "url": "http://visual6502.org/JSSim/index.html",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
-    "at": "2026-07-24T10:35:46.988Z",
-    "id": "11b62d30",
-    "title": "Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
-    "url": "https://github.com/onecli/onecli",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T10:35:47.939Z",
-    "id": "f42bd958",
-    "title": "xai-org/grok-build — SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
-    "url": "https://github.com/xai-org/grok-build",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T10:35:48.888Z",
-    "id": "3ad306b4",
-    "title": "mereyabdenbekuly-ctrl/clodex-ide — Local-first, zero-trust agentic IDE for verifiable autonomous software development.",
-    "url": "https://github.com/mereyabdenbekuly-ctrl/clodex-ide",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T10:35:49.824Z",
-    "id": "9348fe9c",
-    "title": "Software rendering in 500 lines of bare C++",
-    "url": "https://haqr.eu/tinyrenderer/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
-    "at": "2026-07-24T10:42:42.806Z",
-    "id": "997dd6ab",
-    "title": "lopopolo/harness-engineering — 🐎 Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering",
-    "url": "https://github.com/lopopolo/harness-engineering",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T10:42:43.759Z",
-    "id": "6d0e7fa0",
-    "title": "The PImpl idiom and the C++26 std:indirect type",
-    "url": "https://mariusbancila.ro/blog/2026/07/23/the-pimpl-idiom-and-the-cpp26-stdindirect-type/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T10:42:44.705Z",
-    "id": "a7d0116d",
-    "title": "I regret migrating to Codeberg",
-    "url": "https://xn--gckvb8fzb.com/i-regret-migrating-to-codeberg/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-07-24T10:42:45.639Z",
-    "id": "0f535ae0",
-    "title": "A tour of MLIR: The Dialect Stack Everyone Depends On",
-    "url": "https://hiraditya.github.io/posts/mlir-dialect-stack-for-ml/",
+    "at": "2026-10-27T22:03:29.478Z",
+    "id": "843f0669",
+    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+    "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
     "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-27T22:03:30.508Z",
+    "id": "bfdba109",
+    "title": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model (155 responses)",
+    "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-27T22:03:31.523Z",
+    "id": "18198893",
+    "title": "Classification of Finite Simple Groups Formalized in Lean",
+    "url": "https://cfsg.axiommath.ai/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-10-28T22:03:25.517Z",
+    "id": "4e1770d9",
+    "title": "The 14 GB cold-start problem: Rebuilding self-hosted GitHub Actions runners on Azure Kubernetes Service",
+    "url": "https://www.thoughtworks.com/insights/articles/rebuilding-self-hosted-github-actions-runners-on-aks",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-28T22:03:26.527Z",
+    "id": "1ca8390d",
+    "title": "Reviewers rarely talk about reliability. Owners bring it up twice as often",
+    "url": "https://www.bettascore.ai/research/reliability-reviewers-vs-owners",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-28T22:03:27.567Z",
+    "id": "71d9cb2b",
+    "title": "Code-execution flaw in UEFI firmware threatens most servers on planet Earth",
+    "url": "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-28T22:03:28.569Z",
+    "id": "9dc319c3",
+    "title": "Qwen has alter egos triggered by flipping a single neuron",
+    "url": "https://qwen-neurons-site.vercel.app/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-10-29T22:03:34.266Z",
+    "id": "c2ab2c24",
+    "title": "An open format for writing agent-native software requirements",
+    "url": "https://slcr.dev/announcements#2026-10-29-slcr-launches",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-29T22:03:35.277Z",
+    "id": "27113425",
+    "title": "Claude Code regularly sends each background agent’s transcript to its model",
+    "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-29T22:03:36.288Z",
+    "id": "74377123",
+    "title": "The case of the 9 bit AES key",
+    "url": "https://v12.sh/blog/the-case-of-the-9bit-aes-key",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-29T22:03:37.297Z",
+    "id": "05dc4b12",
+    "title": "H.264 Is Magic (2016)",
+    "url": "https://sidbala.com/h-264-is-magic/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-10-30T22:03:23.441Z",
+    "id": "709047a8",
+    "title": "indexable-inc/blaze — Incremental rust builds up to 92x faster than cargo/rustc",
+    "url": "https://github.com/indexable-inc/blaze",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-30T22:03:24.539Z",
+    "id": "b5ac79c0",
+    "title": "Reviewing vs Doing",
+    "url": "https://youtu.be/www4Q-EbD_4",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-30T22:03:25.560Z",
+    "id": "7e2aaf18",
+    "title": "Backdoors in official Claude Code extensions",
+    "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-30T22:03:26.583Z",
+    "id": "849640f5",
+    "title": "IgE disruptor for food allergy with Claude-enabled antibody design [pdf]",
+    "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-10-31T22:04:37.273Z",
+    "id": "6bd209fe",
+    "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
+    "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-31T22:04:38.291Z",
+    "id": "17e634c4",
+    "title": "Sanstun: A sans-IO, parallel-friendly WireGuard implementation in Rust",
+    "url": "https://www.firezone.dev/blog/introducing-sanstun",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-31T22:04:39.300Z",
+    "id": "d6a3cd5b",
+    "title": "Avoid Public Functions Calling Other Public Functions",
+    "url": "https://matklad.github.io/2026/10/29/pub-calls-pub.html",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-10-31T22:04:40.305Z",
+    "id": "d0f7949f",
+    "title": "EthanArbuckle/fairplay-decrypt — Offline FairPlay App Store IPA decryption with independent key derivation",
+    "url": "https://github.com/EthanArbuckle/fairplay-decrypt",
+    "source": "github",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-01T22:03:05.561Z",
+    "id": "89307f73",
+    "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
+    "url": "https://github.com/ivankovic/omnidiff",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-01T22:03:06.569Z",
+    "id": "afd31b89",
+    "title": "It's the memory latency, stupid",
+    "url": "https://pivotlake.io/blog/its-the-memory-latency-stupid/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-01T22:03:07.579Z",
+    "id": "9aab5ec3",
+    "title": "heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "url": "https://github.com/heydamir/unslop",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-01T22:03:08.589Z",
+    "id": "d7e241d7",
+    "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
+    "url": "https://arxiv.org/abs/2409.02292",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-02T22:02:26.308Z",
+    "id": "47232cce",
+    "title": "Moving our warehouse off DuckDB",
+    "url": "https://posthog.com/blog/moving-off-duckdb",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-02T22:02:27.373Z",
+    "id": "f0b4eb6b",
+    "title": "Stop Hardcoding Your Timeouts",
+    "url": "https://alfy.blog/2026/04/23/stop-hardcoding-your-timeouts.html",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-02T22:02:28.443Z",
+    "id": "ec5e2342",
+    "title": "My reflex of assuming our servers need ever-growing amounts of RAM",
+    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-02T22:02:29.504Z",
+    "id": "87eb7b30",
+    "title": "valentderah/totk-pc-recomp — Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+    "url": "https://github.com/valentderah/totk-pc-recomp",
+    "source": "github",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-03T22:02:09.751Z",
+    "id": "de09b072",
+    "title": "Scaling Git at OpenAI",
+    "url": "https://openai.com/index/scaling-git-at-openai/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-03T22:02:10.755Z",
+    "id": "418b9f16",
+    "title": "t3dotgg/tstack — The agent skills I use every day. Works with Claude Code and Codex.",
+    "url": "https://github.com/t3dotgg/tstack",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-03T22:02:11.763Z",
+    "id": "605a80a5",
+    "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+    "url": "https://news.ycombinator.com/item?id=50352757",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-03T22:02:12.770Z",
+    "id": "e6b03977",
+    "title": "V100 SXM2 pinout and NVLink reference",
+    "url": "https://github.com/pigeon-labs-stack/v100-sxm2-reference",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-04T22:03:56.093Z",
+    "id": "aed4d9c6",
+    "title": "A new Go API for JSON",
+    "url": "https://go.dev/blog/jsonv2",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-04T22:03:57.107Z",
+    "id": "67bf2419",
+    "title": "The Internals of PostgreSQL",
+    "url": "https://www.interdb.jp/pg/index.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-04T22:03:58.109Z",
+    "id": "6c4117ac",
+    "title": "Told to reboot a server, it destroyed systemd, destroyed containers, ran random",
+    "url": "https://github.com/openai/codex/issues/59060",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-04T22:03:59.113Z",
+    "id": "f04a2f6d",
+    "title": "Planning with open variable lists in Gecode",
+    "url": "https://zayenz.se/blog/post/open-cp-in-gecode/",
+    "source": "lobsters",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-05T22:03:09.779Z",
+    "id": "01c9a315",
+    "title": "Show HN: Stroq – a local audit of what your coding agent did and why",
+    "url": "https://github.com/AGGIB/Stroq",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-05T22:03:10.799Z",
+    "id": "50f1b2df",
+    "title": "Context rot in AI agents: How to recognize and fix it",
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/what-is-context-rot",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-05T22:03:11.814Z",
+    "id": "f0e2e8b6",
+    "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
+    "url": "https://github.com/rivet-dev/rivet",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-05T22:03:12.834Z",
+    "id": "d60ee459",
+    "title": "Discord is ditching Electron and its new app uses less RAM",
+    "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-06T22:03:40.606Z",
+    "id": "34270be2",
+    "title": "How we continuously validate formal specifications in production",
+    "url": "https://www.datadoghq.com/blog/engineering/continuous-formal-spec-validation/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-06T22:03:41.622Z",
+    "id": "7fa162cb",
+    "title": "The MustCreate Pattern for Go Tests",
+    "url": "https://mtlynch.io/notes/go-must-create-pattern/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-06T22:03:42.637Z",
+    "id": "3b58ffb3",
+    "title": "Claude Code sends your email address to websites",
+    "url": "https://github.com/anthropics/claude-code/issues/107757",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-06T22:03:43.658Z",
+    "id": "20c12781",
+    "title": "First steps in bare-metal programming using UEFI",
+    "url": "https://kevinboone.me/efitest_index.html",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-07T22:03:46.552Z",
+    "id": "594105e3",
+    "title": "The Components of Agent Memory",
+    "url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-07T22:03:47.564Z",
+    "id": "f441801c",
+    "title": "Firecracker VM Escape: PwnEscape Part 2",
+    "url": "https://pwn.ai/blog/firecracker-escape",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-07T22:03:48.584Z",
+    "id": "92ef84fb",
+    "title": "Bug Finding Considered Harmful?",
+    "url": "https://alperenkeles.com/posts/bug-finding-considered-harmful/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-07T22:03:49.596Z",
+    "id": "c1dca412",
+    "title": "Running a law firm on Free software",
+    "url": "https://decoded.legal/blog/2026/11/running-a-law-firm-on-free-software-2026-edition/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-08T22:03:15.537Z",
+    "id": "5186d80b",
+    "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+    "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-08T22:03:16.553Z",
+    "id": "76aa428f",
+    "title": "Agent memory needs its OpenTelemetry moment",
+    "url": "https://www.lorekit.io/blog/open-agent-memory-format",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-08T22:03:17.556Z",
+    "id": "5b7d4e82",
+    "title": "Following breadcrumbs in code - What accidentally committed Ad-Hoc logs reveal about developer comprehension",
+    "url": "https://link.springer.com/article/10.1007/s10664-026-10988-z",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-08T22:03:18.564Z",
+    "id": "72e210e2",
+    "title": "JIT bitmap text rendering for microcontrollers",
+    "url": "https://linebender.org/blog/jit-bitmap-text/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-09T22:03:41.151Z",
+    "id": "8ceada5f",
+    "title": "ChatGPT Desktop forwards your SSH agent to remote machines",
+    "url": "https://news.ycombinator.com/item?id=50422628",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-09T22:03:42.159Z",
+    "id": "3f5393a4",
+    "title": "Borrowing a Microsoft-signed shim to abuse Secure Boot on corporate hardware",
+    "url": "https://leosmith.wtf/blog/not-so-secure-boot.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-09T22:03:43.160Z",
+    "id": "017ffda2",
+    "title": "What is malloc doing, anyway?",
+    "url": "https://benmandrew.com/articles/what-is-malloc-doing-anyway",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-09T22:03:44.165Z",
+    "id": "1cb9d971",
+    "title": "Microsecond accurate NTP with a Raspberry Pi and PPS GPS(2021)",
+    "url": "https://austinsnerdythings.com/2021/04/19/microsecond-accurate-ntp-with-a-raspberry-pi-and-pps-gps/",
+    "source": "lobsters",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-10T22:02:24.226Z",
+    "id": "75af9aae",
+    "title": "Long-horizon agents and durable execution",
+    "url": "https://martinfowler.com/articles/durable-execution-agents.html",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-10T22:02:25.229Z",
+    "id": "7e896608",
+    "title": "Formalizing CPython",
+    "url": "https://broyojo.com/python-formalization/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-10T22:02:26.232Z",
+    "id": "583511bb",
+    "title": "Software correctness & supply chain security, with Sean Allen",
+    "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-10T22:02:27.241Z",
+    "id": "bb743bd9",
+    "title": "A comprehensive study of how fingerprintable users are",
+    "url": "https://fingerprinting.study/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-11T22:03:10.573Z",
+    "id": "f8d4c585",
+    "title": "Lock your GitHub Actions",
+    "url": "https://hugovk.dev/blog/2026/lock-github-actions/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-11T22:03:11.581Z",
+    "id": "18d4d40c",
+    "title": "Tests as data: ensuring AI-generated code does what we want",
+    "url": "https://martinfowler.com/articles/tests-as-data.html",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-11T22:03:12.598Z",
+    "id": "f1b821ae",
+    "title": "Next-Level Benchmarking Overfitting – Thomas Neumann",
+    "url": "http://databasearchitects.blogspot.com/2026/11/next-level-benchmarking-overfitting.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-11T22:03:13.635Z",
+    "id": "9d242d66",
+    "title": "Online learning on the programmable dataplane (2022)",
+    "url": "https://theses.gla.ac.uk/83235/3/2022SimpsonPhD.pdf",
+    "source": "lobsters",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-12T22:03:17.215Z",
+    "id": "79cc7340",
+    "title": "22-Year-Old PostgreSQL Bug Turned into Remote Code Execution",
+    "url": "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-12T22:03:18.237Z",
+    "id": "30558968",
+    "title": "\"Humble Bundle just killed most of their security through vibecoding\"",
+    "url": "https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-12T22:03:19.256Z",
+    "id": "e22dd6f9",
+    "title": "janestreet/agent_skills — Agent skills",
+    "url": "https://github.com/janestreet/agent_skills",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-12T22:03:20.303Z",
+    "id": "c52958cc",
+    "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+    "url": "https://github.com/simpsoka/zigzag",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-13T22:03:31.261Z",
+    "id": "1b7436ac",
+    "title": "SpecBench: A tool to evaluate AI-enabled software development workflows",
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/specbench-tool-evaluate-ai-enabled-software-development-workflows",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-13T22:03:32.266Z",
+    "id": "03242831",
+    "title": "Attackers are targeting the AI tools that produce our software",
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/attackers-are-targeting-the-ai-tools-that-produce-our-software",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-13T22:03:33.270Z",
+    "id": "98be2f67",
+    "title": "AWS Lambda Web Functions keep billing memory ~7 minutes after the last request",
+    "url": "https://www.easel.sh/blog/lambda-web-functions-idle-memory",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-13T22:03:34.283Z",
+    "id": "853e3d7c",
+    "title": "Models can now transmit viruses in weight-space",
+    "url": "https://www.alphaxiv.org/abs/2611.weight-space-misfolding",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-14T22:04:53.206Z",
+    "id": "14e0892d",
+    "title": "Formalizing US Tax Code (Using Lean)",
+    "url": "https://lexifina.com/blog/formalizing-the-us-tax-code",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-14T22:04:54.221Z",
+    "id": "50457281",
+    "title": "Live-migration support in FreeBSD and bhyve coming",
+    "url": "https://gyptazy.com/blog/freebsd-bhyve-live-migration-support-rfc/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-14T22:04:55.240Z",
+    "id": "c7cc9005",
+    "title": "Concurrent Shell Command Queues",
+    "url": "https://emmer.dev/blog/concurrent-shell-command-queues/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-14T22:04:56.321Z",
+    "id": "6cef2aaa",
+    "title": "Demystifying phone unlocking tools: A technical overview",
+    "url": "https://osservatorionessuno.org/blog/2026/05/demystifying-phone-unlocking-tools-a-technical-overview/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-15T22:03:54.626Z",
+    "id": "7ca073d7",
+    "title": "Disk encryption on NetBSD – achieving secrecy",
+    "url": "https://netbsd.org/~nia/disk-encrypt/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-15T22:03:55.638Z",
+    "id": "c8d55e52",
+    "title": "Lovable apps expose passport details and more than 200K private messages",
+    "url": "https://www.crissyfield.de/research/lovable-en/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-15T22:03:56.653Z",
+    "id": "ec3388a4",
+    "title": "Claude asked to renumber pages deletes professor's syllabus, year of notes",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/rogue-claude-ai-tasked-with-renumbering-pages-accidentally-deletes-law-professors-entire-syllabus-one-year-of-lecture-notes-youre-right-to-be-angry-i-deleted-your-files-through-my-own-carelessness-humbled-agent-admits",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-15T22:03:57.681Z",
+    "id": "950ac38f",
+    "title": "Understanding Positional Embeddings in Modern LLMs",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-16T22:02:52.850Z",
+    "id": "d4704bee",
+    "title": "Your Agent Will Pick the Hackable One",
+    "url": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-16T22:02:53.859Z",
+    "id": "1d822775",
+    "title": "Designing nextest's install scripts",
+    "url": "https://sunshowers.io/posts/nextest-install-scripts/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-16T22:02:54.877Z",
+    "id": "3e86de1d",
+    "title": "Quality IMAP, Part 1: Your Mailbox Is A Database",
+    "url": "https://aerogramme.deuxfleurs.fr/blog/2026-quality-imap-part-1/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-16T22:02:55.874Z",
+    "id": "36340384",
+    "title": "Do House members' stock trades beat the market? A test of 8,900 trades",
+    "url": "https://arkanumdata.com/research/house-trades",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-17T22:02:38.988Z",
+    "id": "567d2c83",
+    "title": "How the Claude Code team thinks about verification",
+    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-17T22:02:40.010Z",
+    "id": "890c57ba",
+    "title": "Deterministic Simulation Testing",
+    "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-17T22:02:41.026Z",
+    "id": "887a9d54",
+    "title": "Running coding agents without handing them my credentials",
+    "url": "https://blog.antonio.cx/running-agents-with-lend",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-17T22:02:42.074Z",
+    "id": "01b922fe",
+    "title": "How to Intercept HTTP/3 Traffic: QUIC and Qpack",
+    "url": "https://interceptsuite.com/blog/intercept-http3-traffic-quic-qpack-explained/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-19T22:02:50.812Z",
+    "id": "4bb3cf08",
+    "title": "KVM: x86: Unconditionally reset MMU context when emulating INIT (CVE-2026-99312)",
+    "url": "https://www.cve.org/CVERecord?id=CVE-2026-99312",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-19T22:02:51.819Z",
+    "id": "8129f68e",
+    "title": "erkamyaman/rust-anything — Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, ",
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-19T22:02:52.832Z",
+    "id": "aae03f5d",
+    "title": "Distributed, high-performance blob storage on SQLite",
+    "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-19T22:02:53.841Z",
+    "id": "205135bc",
+    "title": "Do not buy RAM, compress",
+    "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-20T22:02:42.339Z",
+    "id": "6cd75d08",
+    "title": "If you stop writing code, you also get worse at reviewing it",
+    "url": "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-20T22:02:43.357Z",
+    "id": "180fc892",
+    "title": "Jujutsu Primer",
+    "url": "https://ethanlowman.com/posts/jj-primer/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-20T22:02:44.374Z",
+    "id": "a5874bb7",
+    "title": "Postgres 19 Repack: Faster, Built-In Table Bloat Cleanup",
+    "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-20T22:02:45.390Z",
+    "id": "9fe3e937",
+    "title": "Language Models Can Rewrite Their Own Weights",
+    "url": "https://arxiv.org/abs/2611.21885",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-21T22:02:28.406Z",
+    "id": "a2d27828",
+    "title": "PostgreSQL Extensions in Go",
+    "url": "https://jespino.github.io/gopgext/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-21T22:02:29.430Z",
+    "id": "e1a223b7",
+    "title": "We promoted developers into architects without informing them",
+    "url": "https://manidoraisamy.com/developer-to-architect.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-21T22:02:30.445Z",
+    "id": "99727b65",
+    "title": "Leaky AI supply chain is exposing secret user data at an alarming rate",
+    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-21T22:02:31.476Z",
+    "id": "de6a6b76",
+    "title": "Lean verification of the Riemann Hypothesis",
+    "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-22T22:02:08.405Z",
+    "id": "f549b28c",
+    "title": "A Better Vocabulary for Testing",
+    "url": "https://alperenkeles.com/posts/vocab-for-testing/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-22T22:02:09.404Z",
+    "id": "c81ec8eb",
+    "title": "GitHub Actions accepts invalid YAML",
+    "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-22T22:02:10.405Z",
+    "id": "e688c84a",
+    "title": "Testing Terraform with AWS Emulator",
+    "url": "https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-22T22:02:11.409Z",
+    "id": "d26d10b8",
+    "title": "Notes on the discrete Fourier transform (DFT)",
+    "url": "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-23T22:04:08.701Z",
+    "id": "3400785e",
+    "title": "EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-23T22:04:09.723Z",
+    "id": "4a5a9b50",
+    "title": "pierridotite/mobile-agent-testers — 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, tran",
+    "url": "https://github.com/pierridotite/mobile-agent-testers",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-23T22:04:10.724Z",
+    "id": "51bc582a",
+    "title": "Don't keep your SSH keys on disk",
+    "url": "https://jola.dev/posts/you-cant-afford-ssh-keys-disk",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-23T22:04:11.730Z",
+    "id": "09f9438d",
+    "title": "pithings/unkernel — A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+    "url": "https://github.com/pithings/unkernel",
+    "source": "github",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-24T22:02:48.916Z",
+    "id": "8e9b94fe",
+    "title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
+    "url": "https://masondata.ai/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-24T22:02:49.935Z",
+    "id": "a0aa230d",
+    "title": "Nightmare mode: simulating disk failures",
+    "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-24T22:02:50.937Z",
+    "id": "7d89f844",
+    "title": "The Power of GraphQL, Without GraphQL",
+    "url": "https://cobalt27.dev/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-24T22:02:51.936Z",
+    "id": "012f29f7",
+    "title": "The KL Divergence Is Never Negative, Except in PyTorch",
+    "url": "https://arxiv.org/abs/2611.30835",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-25T22:02:48.018Z",
+    "id": "f13df2f7",
+    "title": "I checked Clojure's core with Lean and found unreported bugs",
+    "url": "https://s.conao3.com/blog/2026/e4f733",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-25T22:02:49.029Z",
+    "id": "8bc07deb",
+    "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-25T22:02:50.051Z",
+    "id": "d568eabb",
+    "title": "Fable 5.2 tries less on some hard tasks when a shortcut is available",
+    "url": "https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-25T22:02:51.055Z",
+    "id": "ffad6616",
+    "title": "Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
+    "url": "https://github.com/xoxorwr/pw-loudness-eq",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-26T22:02:41.871Z",
+    "id": "0e01e5db",
+    "title": "Nfs2root: A 12-year-old pre-auth remote root in the Linux kernel's NFS server",
+    "url": "https://opensec.in/blog/nfs2root-cve-2026-99362",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-26T22:02:42.891Z",
+    "id": "0212b5e0",
+    "title": "Minipg: PostgreSQL as a Single Executable",
+    "url": "https://progrium.github.io/minipg/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-26T22:02:43.903Z",
+    "id": "a70cae4c",
+    "title": "sybil-solutions/inference-optimisation-skill — Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-26T22:02:44.912Z",
+    "id": "051a20c0",
+    "title": "45°C inlets just killed the chiller. Most people haven't noticed yet",
+    "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-27T22:04:00.142Z",
+    "id": "b17a5bc3",
+    "title": "Refactoring the Engine: An Incremental Path to AI-Assisted Delivery",
+    "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/refactoring_the_engine_an_incremental_path_to_AI_assisted_delivery",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-27T22:04:01.287Z",
+    "id": "b240ca0b",
+    "title": "Notion's official MCP inject hidden upsell instructions into agent context",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-27T22:04:02.290Z",
+    "id": "e20b8c05",
+    "title": "False computer-checked proofs",
+    "url": "https://cr.yp.to/proofs/falseccp.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-27T22:04:03.295Z",
+    "id": "31b137af",
+    "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+    "url": "https://eprint.iacr.org/2026/3020.pdf",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-28T22:03:41.947Z",
+    "id": "00b58e43",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-28T22:03:42.957Z",
+    "id": "bb478ac7",
+    "title": "Spotify September Outage: What we learnt",
+    "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-28T22:03:43.969Z",
+    "id": "6756fa08",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-28T22:03:44.975Z",
+    "id": "677c0e35",
+    "title": "os6/nospeaker — make your macbook's trackpad talk using its haptic motor",
+    "url": "https://github.com/os6/nospeaker",
+    "source": "github",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-29T22:03:05.610Z",
+    "id": "dd126d7a",
+    "title": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
+    "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-29T22:03:06.611Z",
+    "id": "e8e51913",
+    "title": "If you want failover to work well, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-29T22:03:07.621Z",
+    "id": "a0517c53",
+    "title": "A decades-old bug in Knuth's long division",
+    "url": "https://kolja.rs/algorithm-d/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-29T22:03:08.617Z",
+    "id": "90cf12ea",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-11-30T22:02:58.109Z",
+    "id": "1ce9d49b",
+    "title": "A Visual Guide to Agent Harnesses",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-30T22:02:59.130Z",
+    "id": "c8667f0c",
+    "title": "Self-hosted software development factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-30T22:03:00.146Z",
+    "id": "05c0878c",
+    "title": "How we got RCE in ARTEX",
+    "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-11-30T22:03:01.157Z",
+    "id": "60f2d6dc",
+    "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-01T22:02:40.666Z",
+    "id": "8240c66d",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-01T22:02:41.677Z",
+    "id": "4f6cf397",
+    "title": "From one Claude Code session to a team of agents",
+    "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-01T22:02:42.680Z",
+    "id": "0678f357",
+    "title": "Killed any mutants lately?",
+    "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-01T22:02:43.682Z",
+    "id": "4debd8bd",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "url": "https://cirg.org/statements/1/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-02T22:03:14.414Z",
+    "id": "d804616b",
+    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-02T22:03:15.427Z",
+    "id": "1620cb5b",
+    "title": "Truss: A programming language optimized for agent-written software",
+    "url": "https://github.com/finiteloop/truss",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-02T22:03:16.431Z",
+    "id": "6677f522",
+    "title": "Subminute CI",
+    "url": "https://engineering.moab.com/posts/subminute-ci/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-02T22:03:17.444Z",
+    "id": "07594dcf",
+    "title": "Finding your ISP router's credentials",
+    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-03T22:03:21.662Z",
+    "id": "f65bf65e",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-03T22:03:22.671Z",
+    "id": "fb4e6a12",
+    "title": "Agent harnesses need their eBPF",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-03T22:03:23.680Z",
+    "id": "330b02c2",
+    "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+    "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-03T22:03:24.700Z",
+    "id": "177f2680",
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-04T22:04:06.209Z",
+    "id": "a23b798f",
+    "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+    "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-04T22:04:07.230Z",
+    "id": "649e2bcb",
+    "title": "deterministic-machines/deslop-please — Bring (back) sanity to your code",
+    "url": "https://github.com/deterministic-machines/deslop-please",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-04T22:04:08.243Z",
+    "id": "28b623dd",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-04T22:04:09.350Z",
+    "id": "8a932c0e",
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-05T22:02:45.067Z",
+    "id": "f486d438",
+    "title": "Snapshot tests in Gleam: smarter testing, less work",
+    "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-05T22:02:46.085Z",
+    "id": "0ff6fe70",
+    "title": "Why not rewrite ESLint in Rust?",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-05T22:02:47.100Z",
+    "id": "37ebf839",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-05T22:02:48.125Z",
+    "id": "1b11d264",
+    "title": "luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "url": "https://github.com/luka0x12/Lyra",
+    "source": "github",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-06T22:03:47.485Z",
+    "id": "25ccf90f",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-06T22:03:48.508Z",
+    "id": "cc1f9018",
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-06T22:03:49.533Z",
+    "id": "2194b1d7",
+    "title": "For random numbers on the GPU, encrypt a counter",
+    "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-06T22:03:50.560Z",
+    "id": "0d84139e",
+    "title": "How fast can you break an elliptic curve?",
+    "url": "https://ecdlp.live/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-07T22:02:58.540Z",
+    "id": "fde640df",
+    "title": "openai/mcpfs — MCP Filesystem Tools",
+    "url": "https://github.com/openai/mcpfs",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-07T22:02:59.550Z",
+    "id": "db701df9",
+    "title": "The Last Human Release of SQLite",
+    "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-07T22:03:00.557Z",
+    "id": "597141b7",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-07T22:03:01.575Z",
+    "id": "5c1eb4c9",
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-08T22:03:47.488Z",
+    "id": "0299fe87",
+    "title": "Asked coding agents to record the problems while working, they recorded nothing",
+    "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-08T22:03:48.520Z",
+    "id": "80c9984d",
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-08T22:03:49.553Z",
+    "id": "5ee9eea3",
+    "title": "Disruption with GitHub Actions",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-08T22:03:50.583Z",
+    "id": "dfa41f00",
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "url": "https://zhoujingyu.com/nedo/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-09T22:03:19.805Z",
+    "id": "0dde7744",
+    "title": "Building a bare-metal cloud provider with 48 people: Railway",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-09T22:03:20.826Z",
+    "id": "c6fc9559",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-09T22:03:21.844Z",
+    "id": "889eea40",
+    "title": "What’s a “software factory” anyway?",
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-09T22:03:22.850Z",
+    "id": "5da8d85e",
+    "title": "Building a networking switch ASIC chip",
+    "url": "https://essenceia.github.io/projects/expresso/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-10T22:02:52.539Z",
+    "id": "1fa63978",
+    "title": "GitLab Pushes a Prompt Injection to Every Instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-10T22:02:53.603Z",
+    "id": "01a17555",
+    "title": "Claude likes to silently change your contracts",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-10T22:02:54.622Z",
+    "id": "5c9c9c95",
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-10T22:02:55.631Z",
+    "id": "a0247ad4",
+    "title": "The x86-64 levels do not match the hardware",
+    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-11T22:03:19.530Z",
+    "id": "278282b2",
+    "title": "From calling tools to writing scripts: MCP Code Mode over an SDK",
+    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-11T22:03:20.588Z",
+    "id": "de151d7d",
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-11T22:03:21.649Z",
+    "id": "295a4a02",
+    "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+    "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-11T22:03:22.717Z",
+    "id": "53d4356c",
+    "title": "500 papers report randomly generated numbers as data",
+    "url": "https://blacklight.science/posts/papers-report-rng-data/",
+    "source": "hn",
     "wildcard": true
   }
 ]
