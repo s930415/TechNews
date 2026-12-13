@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-10-28T22:03:27.567Z",
-    "id": "71d9cb2b",
-    "title": "Code-execution flaw in UEFI firmware threatens most servers on planet Earth",
-    "url": "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-28T22:03:28.569Z",
-    "id": "9dc319c3",
-    "title": "Qwen has alter egos triggered by flipping a single neuron",
-    "url": "https://qwen-neurons-site.vercel.app/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-10-29T22:03:34.266Z",
     "id": "c2ab2c24",
     "title": "An open format for writing agent-native software requirements",
@@ -1420,6 +1404,38 @@
     "id": "8d786372",
     "title": "Cosmopolitan v5.0",
     "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-13T22:02:29.273Z",
+    "id": "f66f6f93",
+    "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+    "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-13T22:02:30.346Z",
+    "id": "1d51a88b",
+    "title": "Opus and Sonnet keep breaking written rules in skills",
+    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-13T22:02:31.423Z",
+    "id": "9509cdd8",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-13T22:02:32.508Z",
+    "id": "291323e1",
+    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
     "source": "hn",
     "wildcard": true
   }
