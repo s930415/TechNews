@@ -1,69 +1,5 @@
 [
   {
-    "at": "2026-10-31T22:04:37.273Z",
-    "id": "6bd209fe",
-    "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-    "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-31T22:04:38.291Z",
-    "id": "17e634c4",
-    "title": "Sanstun: A sans-IO, parallel-friendly WireGuard implementation in Rust",
-    "url": "https://www.firezone.dev/blog/introducing-sanstun",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-31T22:04:39.300Z",
-    "id": "d6a3cd5b",
-    "title": "Avoid Public Functions Calling Other Public Functions",
-    "url": "https://matklad.github.io/2026/10/29/pub-calls-pub.html",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-10-31T22:04:40.305Z",
-    "id": "d0f7949f",
-    "title": "EthanArbuckle/fairplay-decrypt — Offline FairPlay App Store IPA decryption with independent key derivation",
-    "url": "https://github.com/EthanArbuckle/fairplay-decrypt",
-    "source": "github",
-    "wildcard": true
-  },
-  {
-    "at": "2026-11-01T22:03:05.561Z",
-    "id": "89307f73",
-    "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
-    "url": "https://github.com/ivankovic/omnidiff",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-01T22:03:06.569Z",
-    "id": "afd31b89",
-    "title": "It's the memory latency, stupid",
-    "url": "https://pivotlake.io/blog/its-the-memory-latency-stupid/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-01T22:03:07.579Z",
-    "id": "9aab5ec3",
-    "title": "heydamir/unslop — A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-    "url": "https://github.com/heydamir/unslop",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-01T22:03:08.589Z",
-    "id": "d7e241d7",
-    "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
-    "url": "https://arxiv.org/abs/2409.02292",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-02T22:02:26.308Z",
     "id": "47232cce",
     "title": "Moving our warehouse off DuckDB",
@@ -1436,6 +1372,38 @@
     "id": "a93e48f1",
     "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
     "url": "https://github.com/ds-kimi/keytremor",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-16T22:03:35.027Z",
+    "id": "c469347e",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-16T22:03:36.063Z",
+    "id": "9a048984",
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-16T22:03:37.100Z",
+    "id": "c38f326e",
+    "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "url": "https://github.com/anomalyco/blood",
+    "source": "github",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-16T22:03:38.164Z",
+    "id": "687dd7f3",
+    "title": "openpilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
     "source": "hn",
     "wildcard": true
   }
