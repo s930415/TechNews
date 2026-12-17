@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-02T22:02:26.308Z",
-    "id": "47232cce",
-    "title": "Moving our warehouse off DuckDB",
-    "url": "https://posthog.com/blog/moving-off-duckdb",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-02T22:02:27.373Z",
-    "id": "f0b4eb6b",
-    "title": "Stop Hardcoding Your Timeouts",
-    "url": "https://alfy.blog/2026/04/23/stop-hardcoding-your-timeouts.html",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-02T22:02:28.443Z",
-    "id": "ec5e2342",
-    "title": "My reflex of assuming our servers need ever-growing amounts of RAM",
-    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/ServerRAMGrowthReflex",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-02T22:02:29.504Z",
-    "id": "87eb7b30",
-    "title": "valentderah/totk-pc-recomp — Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-    "url": "https://github.com/valentderah/totk-pc-recomp",
-    "source": "github",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-03T22:02:09.751Z",
     "id": "de09b072",
     "title": "Scaling Git at OpenAI",
@@ -1404,6 +1372,38 @@
     "id": "687dd7f3",
     "title": "openpilot 1.0",
     "url": "https://blog.comma.ai/openpilot1.0/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-17T22:02:54.973Z",
+    "id": "dcbe77c5",
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-17T22:02:56.053Z",
+    "id": "4594ade9",
+    "title": "Execution in the Kingdom of Agents - Bryan Cantrill",
+    "url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-17T22:02:57.126Z",
+    "id": "39d5819f",
+    "title": "Correct Software II: What Went Wrong",
+    "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-17T22:02:58.208Z",
+    "id": "29fb0599",
+    "title": "Evolving a Coding Font for Astigmatism",
+    "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
     "source": "hn",
     "wildcard": true
   }
