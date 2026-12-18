@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-03T22:02:09.751Z",
-    "id": "de09b072",
-    "title": "Scaling Git at OpenAI",
-    "url": "https://openai.com/index/scaling-git-at-openai/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-03T22:02:10.755Z",
-    "id": "418b9f16",
-    "title": "t3dotgg/tstack — The agent skills I use every day. Works with Claude Code and Codex.",
-    "url": "https://github.com/t3dotgg/tstack",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-03T22:02:11.763Z",
-    "id": "605a80a5",
-    "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
-    "url": "https://news.ycombinator.com/item?id=50352757",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-03T22:02:12.770Z",
-    "id": "e6b03977",
-    "title": "V100 SXM2 pinout and NVLink reference",
-    "url": "https://github.com/pigeon-labs-stack/v100-sxm2-reference",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-04T22:03:56.093Z",
     "id": "aed4d9c6",
     "title": "A new Go API for JSON",
@@ -1405,6 +1373,38 @@
     "title": "Evolving a Coding Font for Astigmatism",
     "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
     "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-18T22:02:42.450Z",
+    "id": "642e1f0e",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-18T22:02:43.473Z",
+    "id": "f8375194",
+    "title": "macOS securityd hands the System keychain master key to any process",
+    "url": "https://seriot.ch/security/macos_securityd_system.html",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-18T22:02:44.493Z",
+    "id": "2f65b893",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "url": "https://github.com/tczajka/slow-sort",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-18T22:02:45.517Z",
+    "id": "df185622",
+    "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only ce",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "source": "github",
     "wildcard": true
   }
 ]
