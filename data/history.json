@@ -1406,5 +1406,37 @@
     "url": "https://github.com/jonathanmuller/NoModem",
     "source": "github",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-19T22:02:46.991Z",
+    "id": "3cb3ef82",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-19T22:02:48.005Z",
+    "id": "c226ed6d",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-19T22:02:49.007Z",
+    "id": "51792dbb",
+    "title": "Google releases an open-source tool that reduces coding agent token usage",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-19T22:02:50.005Z",
+    "id": "5d220909",
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "source": "hn",
+    "wildcard": true
   }
 ]
