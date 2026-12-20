@@ -1,69 +1,5 @@
 [
   {
-    "at": "2026-11-04T22:03:56.093Z",
-    "id": "aed4d9c6",
-    "title": "A new Go API for JSON",
-    "url": "https://go.dev/blog/jsonv2",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-04T22:03:57.107Z",
-    "id": "67bf2419",
-    "title": "The Internals of PostgreSQL",
-    "url": "https://www.interdb.jp/pg/index.html",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-04T22:03:58.109Z",
-    "id": "6c4117ac",
-    "title": "Told to reboot a server, it destroyed systemd, destroyed containers, ran random",
-    "url": "https://github.com/openai/codex/issues/59060",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-04T22:03:59.113Z",
-    "id": "f04a2f6d",
-    "title": "Planning with open variable lists in Gecode",
-    "url": "https://zayenz.se/blog/post/open-cp-in-gecode/",
-    "source": "lobsters",
-    "wildcard": true
-  },
-  {
-    "at": "2026-11-05T22:03:09.779Z",
-    "id": "01c9a315",
-    "title": "Show HN: Stroq – a local audit of what your coding agent did and why",
-    "url": "https://github.com/AGGIB/Stroq",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-05T22:03:10.799Z",
-    "id": "50f1b2df",
-    "title": "Context rot in AI agents: How to recognize and fix it",
-    "url": "https://www.thoughtworks.com/insights/blog/generative-ai/what-is-context-rot",
-    "source": "rss",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-05T22:03:11.814Z",
-    "id": "f0e2e8b6",
-    "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
-    "url": "https://github.com/rivet-dev/rivet",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-05T22:03:12.834Z",
-    "id": "d60ee459",
-    "title": "Discord is ditching Electron and its new app uses less RAM",
-    "url": "https://www.theverge.com/news/1027379/discord-ditching-electron-web-app",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-06T22:03:40.606Z",
     "id": "34270be2",
     "title": "How we continuously validate formal specifications in production",
@@ -1436,6 +1372,38 @@
     "id": "5d220909",
     "title": "What code looks like when you're blind",
     "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-20T22:03:34.649Z",
+    "id": "dc955f0d",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-20T22:03:35.669Z",
+    "id": "d10a19c5",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/#exploitation",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-20T22:03:36.688Z",
+    "id": "305da2ca",
+    "title": "Remediation as a service: turning security findings into changes teams can ship",
+    "url": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship",
+    "source": "rss",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-20T22:03:37.703Z",
+    "id": "21c74e1c",
+    "title": "AMD's Venice SoC: Navigating the Data Canals",
+    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
     "source": "hn",
     "wildcard": true
   }
