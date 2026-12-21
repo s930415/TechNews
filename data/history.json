@@ -1406,5 +1406,37 @@
     "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
     "source": "hn",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-21T22:03:11.093Z",
+    "id": "565690bc",
+    "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+    "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-21T22:03:12.103Z",
+    "id": "b2b0f386",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-21T22:03:13.105Z",
+    "id": "b579bc75",
+    "title": "We have protobuf at home",
+    "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-21T22:03:14.108Z",
+    "id": "bd1888c2",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "source": "hn",
+    "wildcard": true
   }
 ]
