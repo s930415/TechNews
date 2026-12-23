@@ -1406,5 +1406,37 @@
     "url": "https://jason.today/radiance-sweeping-post",
     "source": "hn",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-23T22:03:00.383Z",
+    "id": "921f33a4",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-23T22:03:01.389Z",
+    "id": "1b5039d1",
+    "title": "My challenge to everyone making TLA+ model checkers",
+    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-23T22:03:02.395Z",
+    "id": "56452d72",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-23T22:03:03.396Z",
+    "id": "41741afa",
+    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+    "url": "https://tufalabs.ai/research/tufazip/",
+    "source": "lobsters",
+    "wildcard": true
   }
 ]
