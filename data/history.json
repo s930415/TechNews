@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-08T22:03:15.537Z",
-    "id": "5186d80b",
-    "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-    "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-08T22:03:16.553Z",
-    "id": "76aa428f",
-    "title": "Agent memory needs its OpenTelemetry moment",
-    "url": "https://www.lorekit.io/blog/open-agent-memory-format",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-08T22:03:17.556Z",
-    "id": "5b7d4e82",
-    "title": "Following breadcrumbs in code - What accidentally committed Ad-Hoc logs reveal about developer comprehension",
-    "url": "https://link.springer.com/article/10.1007/s10664-026-10988-z",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-08T22:03:18.564Z",
-    "id": "72e210e2",
-    "title": "JIT bitmap text rendering for microcontrollers",
-    "url": "https://linebender.org/blog/jit-bitmap-text/",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-09T22:03:41.151Z",
     "id": "8ceada5f",
     "title": "ChatGPT Desktop forwards your SSH agent to remote machines",
@@ -1437,6 +1405,38 @@
     "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
     "url": "https://tufalabs.ai/research/tufazip/",
     "source": "lobsters",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-24T22:02:59.918Z",
+    "id": "ed71a8a4",
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-24T22:03:00.946Z",
+    "id": "3ac06279",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-24T22:03:02.010Z",
+    "id": "5e22eef4",
+    "title": "Futhark 1.0 released",
+    "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-24T22:03:03.057Z",
+    "id": "49b082ed",
+    "title": "I built a live commentator for my kids' table hockey game",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "source": "hn",
     "wildcard": true
   }
 ]
