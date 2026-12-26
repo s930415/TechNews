@@ -1406,5 +1406,37 @@
     "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
     "source": "hn",
     "wildcard": true
+  },
+  {
+    "at": "2026-12-26T22:02:56.409Z",
+    "id": "8ce81b11",
+    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "url": "https://github.com/bazelbuild/bazel/issues/32824",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-26T22:02:57.428Z",
+    "id": "16fc53a6",
+    "title": "Bash is the only tool a coding agent needs",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-26T22:02:58.435Z",
+    "id": "e0032f20",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-26T22:02:59.440Z",
+    "id": "d80d6029",
+    "title": "Happy Eyeballs v3 in Firefox",
+    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "source": "hn",
+    "wildcard": true
   }
 ]
