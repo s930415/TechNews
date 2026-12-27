@@ -1,69 +1,5 @@
 [
   {
-    "at": "2026-11-11T22:03:10.573Z",
-    "id": "f8d4c585",
-    "title": "Lock your GitHub Actions",
-    "url": "https://hugovk.dev/blog/2026/lock-github-actions/",
-    "source": "lobsters",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-11T22:03:11.581Z",
-    "id": "18d4d40c",
-    "title": "Tests as data: ensuring AI-generated code does what we want",
-    "url": "https://martinfowler.com/articles/tests-as-data.html",
-    "source": "rss",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-11T22:03:12.598Z",
-    "id": "f1b821ae",
-    "title": "Next-Level Benchmarking Overfitting – Thomas Neumann",
-    "url": "http://databasearchitects.blogspot.com/2026/11/next-level-benchmarking-overfitting.html",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-11T22:03:13.635Z",
-    "id": "9d242d66",
-    "title": "Online learning on the programmable dataplane (2022)",
-    "url": "https://theses.gla.ac.uk/83235/3/2022SimpsonPhD.pdf",
-    "source": "lobsters",
-    "wildcard": true
-  },
-  {
-    "at": "2026-11-12T22:03:17.215Z",
-    "id": "79cc7340",
-    "title": "22-Year-Old PostgreSQL Bug Turned into Remote Code Execution",
-    "url": "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-12T22:03:18.237Z",
-    "id": "30558968",
-    "title": "\"Humble Bundle just killed most of their security through vibecoding\"",
-    "url": "https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/",
-    "source": "hn",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-12T22:03:19.256Z",
-    "id": "e22dd6f9",
-    "title": "janestreet/agent_skills — Agent skills",
-    "url": "https://github.com/janestreet/agent_skills",
-    "source": "github",
-    "wildcard": false
-  },
-  {
-    "at": "2026-11-12T22:03:20.303Z",
-    "id": "c52958cc",
-    "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-    "url": "https://github.com/simpsoka/zigzag",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-13T22:03:31.261Z",
     "id": "1b7436ac",
     "title": "SpecBench: A tool to evaluate AI-enabled software development workflows",
@@ -1436,6 +1372,38 @@
     "id": "d80d6029",
     "title": "Happy Eyeballs v3 in Firefox",
     "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-27T22:03:17.973Z",
+    "id": "ad268cda",
+    "title": "Parrot – Find tests that pass without testing anything",
+    "url": "https://github.com/ghassan-gaidi/parrot",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-27T22:03:19.013Z",
+    "id": "334baf0c",
+    "title": "Rust’s LLM policy doesn’t work",
+    "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "source": "lobsters",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-27T22:03:20.038Z",
+    "id": "fe36ca78",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-27T22:03:21.057Z",
+    "id": "b15171f5",
+    "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+    "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf",
     "source": "hn",
     "wildcard": true
   }
