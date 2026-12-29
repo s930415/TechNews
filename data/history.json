@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-11-13T22:03:34.283Z",
-    "id": "853e3d7c",
-    "title": "Models can now transmit viruses in weight-space",
-    "url": "https://www.alphaxiv.org/abs/2611.weight-space-misfolding",
-    "source": "hn",
-    "wildcard": true
-  },
-  {
     "at": "2026-11-14T22:04:53.206Z",
     "id": "14e0892d",
     "title": "Formalizing US Tax Code (Using Lean)",
@@ -1412,6 +1404,38 @@
     "id": "f8caf3e6",
     "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
     "url": "https://echo.ls/smb1-ace/",
+    "source": "hn",
+    "wildcard": true
+  },
+  {
+    "at": "2026-12-29T22:02:26.976Z",
+    "id": "e14ef341",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-29T22:02:27.977Z",
+    "id": "3b6b4ddc",
+    "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+    "url": "https://buildwithchorus.com/review",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-29T22:02:28.993Z",
+    "id": "f0143b45",
+    "title": "Beyond the Git bottleneck: scaling Git on any server",
+    "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+    "source": "hn",
+    "wildcard": false
+  },
+  {
+    "at": "2026-12-29T22:02:30.141Z",
+    "id": "c1761349",
+    "title": "Small, quirky, needy: building language models from scratch [video]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
     "source": "hn",
     "wildcard": true
   }
